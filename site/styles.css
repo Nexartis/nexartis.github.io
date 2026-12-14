@@ -329,12 +329,91 @@ a {
 	border-color: var(--border-strong);
 }
 
-.studio-card img {
+.studio-card img,
+.card-visual {
 	width: 100%;
 	aspect-ratio: 16 / 9;
-	object-fit: cover;
 	display: block;
 	border-bottom: 1px solid var(--border);
+}
+
+.studio-card img {
+	object-fit: cover;
+}
+
+.card-visual {
+	background:
+		radial-gradient(ellipse 75% 75% at 85% 20%, rgba(88, 199, 220, 0.14), transparent 65%),
+		radial-gradient(ellipse 65% 65% at 15% 85%, rgba(124, 134, 249, 0.12), transparent 65%),
+		linear-gradient(180deg, #101521 0%, #0b0e15 100%);
+	padding: 18px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.card-visual__eyebrow {
+	font-family: var(--font-mono);
+	font-size: 11px;
+	color: var(--cyan);
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.card-visual__stack {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.card-visual__chip {
+	font-family: var(--font-mono);
+	font-size: 11px;
+	color: var(--ink);
+	background: rgba(255, 255, 255, 0.055);
+	border: 1px solid var(--border-strong);
+	border-radius: 5px;
+	padding: 3px 8px;
+}
+
+.pillar-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 12px;
+	margin-bottom: 24px;
+}
+
+.pillar-card {
+	padding: 16px;
+	border-radius: 10px;
+	border: 1px solid var(--border);
+	background: var(--surface);
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.pillar-card__num {
+	font-family: var(--font-mono);
+	font-size: 11px;
+	color: var(--cyan);
+}
+
+.pillar-card__title {
+	font-size: 14.5px;
+	font-weight: 700;
+}
+
+.pillar-card__desc {
+	font-size: 12.5px;
+	color: var(--ink-body);
+}
+
+.proof-strip {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 24px;
 }
 
 .studio-card__body {
@@ -431,6 +510,9 @@ a {
 	.hero__grid {
 		grid-template-columns: 1fr;
 	}
+	.pillar-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
 	.grid-3,
 	.fork-list {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -444,6 +526,7 @@ a {
 	.nav__links {
 		display: none;
 	}
+	.pillar-grid,
 	.grid-3,
 	.fork-list {
 		grid-template-columns: 1fr;
