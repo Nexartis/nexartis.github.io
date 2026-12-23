@@ -9,4 +9,4 @@ Static GitHub Pages showcase hub served at [**https://nexartis.github.io/**](htt
 
 ## Deployment
 
-The static site under [`site/`](./site/) deploys automatically to GitHub Pages on pushes to `main` via [`.github/workflows/pages.yml`](./.github/workflows/pages.yml).
+The static site under [`site/`](./site/) deploys automatically to GitHub Pages on pushes to `prod` via [`.github/workflows/pages.yml`](./.github/workflows/pages.yml).
